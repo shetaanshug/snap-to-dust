@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snap to Dust — Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Snap to Dust Chrome extension. No servers, no network requests, no tracking.">
+<style>
+  :root {
+    --bg: #121016; --panel: #1b1822; --line: #2c2735;
+    --text: #ece6f5; --muted: #9a92a8; --accent: #e3b23c; --violet: #8b6cf0;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 16px 80px; }
+  h1 { font-size: clamp(28px, 6vw, 38px); margin: 0 0 6px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 8px; font-size: 15px; }
+  .date { color: var(--muted); font-size: 13px; margin: 0 0 32px; }
+  .lede {
+    font-size: 17px; color: var(--text); background: var(--panel);
+    border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 10px; padding: 16px 18px; margin: 0 0 36px;
+  }
+  section { margin: 0 0 32px; }
+  h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted); margin: 0 0 10px; font-weight: 650;
+  }
+  p { margin: 0 0 12px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 12px; }
+  b { color: var(--text); font-weight: 650; }
+  a { color: var(--violet); }
+  footer {
+    margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px;
+  }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+      --bg: #fbfafc; --panel: #f2f0f6; --line: #e0dce8;
+      --text: #1a1622; --muted: #635c70; --violet: #6b4fd8;
+      color-scheme: light;
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Snap to Dust — a Chrome extension for video calls</p>
+  <p class="date">Last updated: 21 November 2026</p>
+
+  <p class="lede">Snap to Dust has no servers and makes no network requests. Everything it does happens inside your own browser, on your own computer.</p>
+
+  <section>
+    <h2>Your camera</h2>
+    <p>On a call page, the extension takes the camera picture your browser is already producing, draws the dust effect on it, and hands the result to the meeting. Small copies of the picture are also passed to a hand model, which is included in the extension and runs on your own processor, so a finger snap can be spotted. No picture, frame or measurement is sent anywhere, stored on disk, or shown to anyone except the people already in your call.</p>
+  </section>
+
+  <section>
+    <h2>Your microphone</h2>
+    <p>Not used at all unless you choose "Sound only" or "Camera or sound" in the popup. If you do, the extension opens its own microphone stream and listens for the sharp click of a snap. The audio is examined as it arrives and immediately discarded; it is never recorded, saved or transmitted. In the default camera setting the microphone is never opened.</p>
+  </section>
+
+  <section>
+    <h2>What is saved</h2>
+    <ul>
+      <li><b>Your settings</b> (on/off, snap sensitivity, which way snaps are detected) are kept in Chrome's synced storage. If you are signed into Chrome with sync turned on, Chrome copies them between your own devices through your Google account, in the same way it syncs your bookmarks. That is a Chrome feature, not something this extension sends.</li>
+      <li><b>The photo of your empty room</b> that the effect needs is held in memory only, for as long as the call page is open. It is never written to disk.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What is not done</h2>
+    <p>No analytics. No tracking. No accounts. No advertising. No third-party services. Nothing is shared with or sold to anyone. The extension requests no permission to read the pages you visit beyond the meeting site it works on.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Use the support contact on the extension's Chrome Web Store listing.</p>
+  </section>
+
+  <footer>
+    Not affiliated with, endorsed by, or sponsored by Google. Google Meet is a trademark of Google LLC.
+  </footer>
+</main>
+</body>
+</html>
